@@ -161,4 +161,4 @@ TRUNCATE ingreso_inventario, producto, proveedor RESTART IDENTITY;
 
 ## Autor
 
-[Nombres y apellidos] – Persistencia de Datos, Universidad Politécnica Salesiana.
+CHULDE NEICER – Persistencia de Datos, Universidad Politécnica Salesiana.
